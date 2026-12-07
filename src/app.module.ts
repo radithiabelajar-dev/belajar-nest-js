@@ -5,6 +5,7 @@ import { AppController } from './app.controller';
 import { AppService } from './app.service';
 import { DatabaseModule, getDbEnvConfig } from './database/database.module';
 import { MasterCategoryModule } from './modules/master-category/master-category.module';
+import { MasterProductsModule } from './modules/master-products/master-products.module';
 
 @Module({
   imports: [
@@ -20,6 +21,7 @@ import { MasterCategoryModule } from './modules/master-category/master-category.
     }),
     DatabaseModule,
     MasterCategoryModule,
+    MasterProductsModule,
   ],
   controllers: [AppController],
   providers: [AppService],
