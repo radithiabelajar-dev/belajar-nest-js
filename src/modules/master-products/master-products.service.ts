@@ -1,8 +1,8 @@
 import { Injectable, NotFoundException } from "@nestjs/common";
 import { MstProductsRepository } from "./repositories/mst-products.repository";
-import { QueryMstProductsDto } from "./dto/query-mst-products";
-import { CreateMstProductsDto } from "./dto/create-mst-products";
-import { UpdateMstProductsDto } from "./dto/update-mst-products";
+import { QueryMstProductsDto } from "./dto/query-mst-products.dto";
+import { CreateMstProductsDto } from "./dto/create-mst-products.dto";
+import { UpdateMstProductsDto } from "./dto/update-mst-products.dto";
 import { MasterCategoryService } from "../master-category/master-category.service";
 
 

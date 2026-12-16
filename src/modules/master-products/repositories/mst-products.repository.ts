@@ -3,9 +3,9 @@ import { InjectRepository } from "@nestjs/typeorm";
 import { MstProducts } from "../entities/mst-products.entity";
 import { Repository } from "typeorm";
 import { Knex } from "knex";
-import { QueryMstProductsDto } from "../dto/query-mst-products";
-import { CreateMstProductsDto } from "../dto/create-mst-products";
-import { UpdateMstProductsDto } from "../dto/update-mst-products";
+import { QueryMstProductsDto } from "../dto/query-mst-products.dto";
+import { CreateMstProductsDto } from "../dto/create-mst-products.dto";
+import { UpdateMstProductsDto } from "../dto/update-mst-products.dto";
 import { KNEX_CONNECTION } from "../../../database/database.module";
 
 @Injectable()
@@ -61,10 +61,10 @@ export class MstProductsRepository {
             'products.created_at as createdAt',
             'products.updated_at as updatedAt',
         ])
-        .orderBy(sortColumn, sortOrder)
-        .orderBy('products.id', 'ASC')
-        .limit(limit)
-        .offset(offset);
+            .orderBy(sortColumn, sortOrder)
+            .orderBy('products.id', 'ASC')
+            .limit(limit)
+            .offset(offset);
 
         const totalPages = totalData === 0 ? 0 : Math.ceil(totalData / limit);
 
@@ -98,7 +98,7 @@ export class MstProductsRepository {
         return this.getById(id);
     }
 
-    delete(id: number){
+    delete(id: number) {
         return this.orm.delete({ id });
     }
 }

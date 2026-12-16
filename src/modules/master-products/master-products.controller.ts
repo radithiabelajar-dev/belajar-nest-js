@@ -1,9 +1,9 @@
 import { Body, Controller, Delete, Get, Param, ParseIntPipe, Patch, Post, Query } from "@nestjs/common";
 import { ApiOperation, ApiTags } from "@nestjs/swagger";
 import { MasterProductsService } from "./master-products.service";
-import { QueryMstProductsDto } from "./dto/query-mst-products";
-import { UpdateMstProductsDto } from "./dto/update-mst-products";
-import { CreateMstProductsDto } from "./dto/create-mst-products";
+import { QueryMstProductsDto } from "./dto/query-mst-products.dto";
+import { UpdateMstProductsDto } from "./dto/update-mst-products.dto";
+import { CreateMstProductsDto } from "./dto/create-mst-products.dto";
 
 
 @ApiTags('Master Product')

@@ -2,9 +2,9 @@ import { Inject, Injectable } from "@nestjs/common";
 import { InjectRepository } from '@nestjs/typeorm';
 import { MstCategory } from "../entities/mst-category.entity";
 import { Repository } from "typeorm";
-import { CreateMstCategoryDto } from "../dto/create-mst-category";
-import { UpdateMstCategoryDto } from "../dto/update-mst-category";
-import { QueryMstCatgoryDto } from "../dto/query-mst-category";
+import { CreateMstCategoryDto } from "../dto/create-mst-category.dto";
+import { UpdateMstCategoryDto } from "../dto/update-mst-category.dto";
+import { QueryMstCatgoryDto } from "../dto/query-mst-category.dto";
 import { Knex } from "knex";
 
 export const KNEX_CONNECTION = 'KNEX_CONNECTION';

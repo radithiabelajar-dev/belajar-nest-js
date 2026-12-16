@@ -11,9 +11,9 @@ import {
 } from '@nestjs/common';
 import { ApiOperation, ApiTags } from '@nestjs/swagger';
 import { MasterCategoryService } from './master-category.service';
-import { UpdateMstCategoryDto } from './dto/update-mst-category';
-import { CreateMstCategoryDto } from './dto/create-mst-category';
-import { QueryMstCatgoryDto } from './dto/query-mst-category';
+import { UpdateMstCategoryDto } from './dto/update-mst-category.dto';
+import { CreateMstCategoryDto } from './dto/create-mst-category.dto';
+import { QueryMstCatgoryDto } from './dto/query-mst-category.dto';
 
 
 @ApiTags('Master Category')

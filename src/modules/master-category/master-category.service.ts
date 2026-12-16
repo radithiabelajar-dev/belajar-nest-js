@@ -1,8 +1,8 @@
 import { Injectable, NotFoundException } from "@nestjs/common";
 import { MstCategoryRepository } from "./repositories/mst-category.repository";
-import { QueryMstCatgoryDto } from "./dto/query-mst-category";
-import { CreateMstCategoryDto } from "./dto/create-mst-category";
-import { UpdateMstCategoryDto } from "./dto/update-mst-category";
+import { QueryMstCatgoryDto } from "./dto/query-mst-category.dto";
+import { CreateMstCategoryDto } from "./dto/create-mst-category.dto";
+import { UpdateMstCategoryDto } from "./dto/update-mst-category.dto";
 
 @Injectable()
 export class MasterCategoryService {
