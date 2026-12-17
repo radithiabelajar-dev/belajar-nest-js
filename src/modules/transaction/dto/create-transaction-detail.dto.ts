@@ -16,5 +16,5 @@ export class CreateTransactionDetailDto {
     @Type(() => Number)
     @IsNumber({ maxDecimalPlaces: 2 })
     @Min(0.01)
-    unitPrice: Number;
+    unitPrice: number;
 }
